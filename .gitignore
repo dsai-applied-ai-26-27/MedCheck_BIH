@@ -1,0 +1,11 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# External database dumps & temporary sheets
+data/ddinter_downloads_code_*.csv
+**/key_with_draft_names.xlsx
+**/key_ddinter_check.xlsx

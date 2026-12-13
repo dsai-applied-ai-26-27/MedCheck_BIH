@@ -1,0 +1,151 @@
+entry,n_ingredients,entry_norm,components,n_components,split,entry_type
+"2,4-dihlorbenzil alkohol, amilmetakrezol, askorbinska kiselina",3,"2,4-dihlorbenzil alkohol, amilmetakrezol, askorbinska kiselina","2,4-dihlorbenzil alkohol | amilmetakrezol | askorbinska kiselina",3,mixed,combination
+"2,4-dihlorbenzil alkohol, amilmetakrezol, lidokain",3,"2,4-dihlorbenzil alkohol, amilmetakrezol, lidokain","2,4-dihlorbenzil alkohol | amilmetakrezol | lidokain",3,mixed,combination
+"acetil salicilna kiselina, pseudoefedrin",2,"acetil salicilna kiselina, pseudoefedrin",acetil salicilna kiselina | pseudoefedrin,2,mixed,combination
+"acetilsalicilna kiselina, askorbinska kiselina",2,"acetilsalicilna kiselina, askorbinska kiselina",acetilsalicilna kiselina | askorbinska kiselina,2,mixed,combination
+"acetilsalicilna kiselina, atorvastatin, ramipril",3,"acetilsalicilna kiselina, atorvastatin, ramipril",acetilsalicilna kiselina | atorvastatin | ramipril,3,mixed,combination
+"acetilsalicilna kiselina, klopidogrel",2,"acetilsalicilna kiselina, klopidogrel",acetilsalicilna kiselina | klopidogrel,2,mixed,combination
+"acetilsalicilna kiselina, kofein, paracetamol",3,"acetilsalicilna kiselina, kofein, paracetamol",acetilsalicilna kiselina | kofein | paracetamol,3,mixed,combination
+"acetilsalicilna kiselina, rosuvastatin",2,"acetilsalicilna kiselina, rosuvastatin",acetilsalicilna kiselina | rosuvastatin,2,mixed,combination
+"adrenalin (epinefrin), lidokain",2,"adrenalin (epinefrin), lidokain",adrenalin (epinefrin) | lidokain,2,mixed,combination
+"alanin, arginin, cistein, fenilalanin, glicin, histidin, izoleucin, leucin, lizin, metionin, prolin, serin, treonin, triptofan, valin",15,"alanin, arginin, cistein, fenilalanin, glicin, histidin, izoleucin, leucin, lizin, metionin, prolin, serin, treonin, triptofan, valin",alanin | arginin | cistein | fenilalanin | glicin | histidin | izoleucin | leucin | lizin | metionin | prolin | serin | treonin | triptofan | valin,15,mixed,combination
+"alanin, arginin, fenilalanin, glicin, histidin, izoleucin, leucin, lizin, metionin, prolin, serin, taurin, tirozin, treonin, triptofan, valin",16,"alanin, arginin, fenilalanin, glicin, histidin, izoleucin, leucin, lizin, metionin, prolin, serin, taurin, tirozin, treonin, triptofan, valin",alanin | arginin | fenilalanin | glicin | histidin | izoleucin | leucin | lizin | metionin | prolin | serin | taurin | tirozin | treonin | triptofan | valin,16,mixed,combination
+"alantoin, heparin, vodeni ekstrakt luka",3,"alantoin, heparin, vodeni ekstrakt luka",alantoin | heparin | vodeni ekstrakt luka,3,mixed,combination
+"alendronska kiselina, holekalciferol",2,"alendronska kiselina, holekalciferol",alendronska kiselina | holekalciferol,2,mixed,combination
+"alfa pinen, anetol, beta pinen, borneol, cineol, fenhon, kamfen",7,"alfa pinen, anetol, beta pinen, borneol, cineol, fenhon, kamfen",alfa pinen | anetol | beta pinen | borneol | cineol | fenhon | kamfen,7,mixed,combination
+"alfa pinen, beta pinen, borneol, cineol, levomentol, kamfen, menton",7,"alfa pinen, beta pinen, borneol, cineol, levomentol, kamfen, menton",alfa pinen | beta pinen | borneol | cineol | levomentol | kamfen | menton,7,mixed,combination
+"alogliptin, metformin",2,"alogliptin, metformin",alogliptin | metformin,2,mixed,combination
+"aluminijum-hidroksid, magnezijum-karbonat, magnezijum-hidroksid",3,"aluminijum-hidroksid, magnezijum-karbonat, magnezijum-hidroksid",aluminijum-hidroksid | magnezijum-karbonat | magnezijum-hidroksid,3,mixed,combination
+"amilorid, hidrohlorotiazid",2,"amilorid, hidrohlorotiazid",amilorid | hidrohlorotiazid,2,mixed,combination
+"aminokiseline, elektroliti",2,"aminokiseline, elektroliti",aminokiseline | elektroliti,2,mixed,combination
+"amlodipin, atorvastatin",2,"amlodipin, atorvastatin",amlodipin | atorvastatin,2,mixed,combination
+"amlodipin, atorvastatin, perindopril",3,"amlodipin, atorvastatin, perindopril",amlodipin | atorvastatin | perindopril,3,mixed,combination
+"amlodipin, bisoprolol",2,"amlodipin, bisoprolol",amlodipin | bisoprolol,2,mixed,combination
+"amlodipin, lizinopril",2,"amlodipin, lizinopril",amlodipin | lizinopril,2,mixed,combination
+"amlodipin, perindopril, rosuvastatin",3,"amlodipin, perindopril, rosuvastatin",amlodipin | perindopril | rosuvastatin,3,mixed,combination
+"amlodipin, ramipril",2,"amlodipin, ramipril",amlodipin | ramipril,2,mixed,combination
+"amoksicilin, klavulanska kiselina",2,"amoksicilin, klavulanska kiselina",amoksicilin | klavulanska kiselina,2,mixed,combination
+"askorbinska kiselina, bakar, cijanokobalamin, cink, folna kiselina, fosfor, gvožđe (II)-fumarat, holekalciferol, kalcijum-hidrgenfosfat, kalcijum-pantotenat, magnezijum, mangan, molibden, nikotinamid, piridoksin, retinol, riboflavin, tiamin, vitamin E",19,"askorbinska kiselina, bakar, cijanokobalamin, cink, folna kiselina, fosfor, gvožđe (ii)-fumarat, holekalciferol, kalcijum-hidrgenfosfat, kalcijum-pantotenat, magnezijum, mangan, molibden, nikotinamid, piridoksin, retinol, riboflavin, tiamin, vitamin e",askorbinska kiselina | bakar | cijanokobalamin | cink | folna kiselina | fosfor | gvožđe (ii)-fumarat | holekalciferol | kalcijum-hidrgenfosfat | kalcijum-pantotenat | magnezijum | mangan | molibden | nikotinamid | piridoksin | retinol | riboflavin | tiamin | vitamin e,19,mixed,combination
+"askorbinska kiselina, dekspantenol, holekalciferol, nikotinamid, piridoksin, retinol, tiamin, vitamin B12, vitamin B2",9,"askorbinska kiselina, dekspantenol, holekalciferol, nikotinamid, piridoksin, retinol, tiamin, vitamin b12, vitamin b2",askorbinska kiselina | dekspantenol | holekalciferol | nikotinamid | piridoksin | retinol | tiamin | vitamin b12 | vitamin b2,9,mixed,combination
+"askorbinska kiselina, dekstrometorfan, paracetamol, pseudoefedrin",4,"askorbinska kiselina, dekstrometorfan, paracetamol, pseudoefedrin",askorbinska kiselina | dekstrometorfan | paracetamol | pseudoefedrin,4,mixed,combination
+"askorbinska kiselina, fenilefrin, paracetamol",3,"askorbinska kiselina, fenilefrin, paracetamol",askorbinska kiselina | fenilefrin | paracetamol,3,mixed,combination
+"askorbinska kiselina, feniramin, paracetamol",3,"askorbinska kiselina, feniramin, paracetamol",askorbinska kiselina | feniramin | paracetamol,3,mixed,combination
+"askorbinska kiselina, folna kiselina, fosfor, holekalciferol, kalcijum-hidrgenfosfat, kalcijum-pantotenat, nikotinamid, piridoksin, retinol, riboflavin, tiamin, vitamin B12",12,"askorbinska kiselina, folna kiselina, fosfor, holekalciferol, kalcijum-hidrgenfosfat, kalcijum-pantotenat, nikotinamid, piridoksin, retinol, riboflavin, tiamin, vitamin b12",askorbinska kiselina | folna kiselina | fosfor | holekalciferol | kalcijum-hidrgenfosfat | kalcijum-pantotenat | nikotinamid | piridoksin | retinol | riboflavin | tiamin | vitamin b12,12,mixed,combination
+"askorbinska kiselina, hlorfenamin, kofein, paracetamol",4,"askorbinska kiselina, hlorfenamin, kofein, paracetamol",askorbinska kiselina | hlorfenamin | kofein | paracetamol,4,mixed,combination
+"askorbinska kiselina, hlorfenamin, paracetamol",3,"askorbinska kiselina, hlorfenamin, paracetamol",askorbinska kiselina | hlorfenamin | paracetamol,3,mixed,combination
+"askorbinska kiselina, kalijum-hlorid, makrogol, natrijum sulfat, natrijum-askorbat, natrijum-hlorid",6,"askorbinska kiselina, kalijum-hlorid, makrogol, natrijum sulfat, natrijum-askorbat, natrijum-hlorid",askorbinska kiselina | kalijum-hlorid | makrogol | natrijum sulfat | natrijum-askorbat | natrijum-hlorid,6,mixed,combination
+"askorbinska kiselina, paracetamol, pseudoefedrin",3,"askorbinska kiselina, paracetamol, pseudoefedrin",askorbinska kiselina | paracetamol | pseudoefedrin,3,mixed,combination
+"askorbinska kiselina, tečni ekstrakt lista bokvice i cvijeta crnog sljeza",2,"askorbinska kiselina, tečni ekstrakt lista bokvice i cvijeta crnog sljeza",askorbinska kiselina | tečni ekstrakt lista bokvice i cvijeta crnog sljeza,2,mixed,combination
+"atropin sulfuricum trit. D5, kalium bichromicum trit. D4, hepar sulfuris trit. D3, silicea trit. D2, mercurius bijodatus trit. D8",5,"atropin sulfuricum trit. d5, kalium bichromicum trit. d4, hepar sulfuris trit. d3, silicea trit. d2, mercurius bijodatus trit. d8",atropin sulfuricum trit. d5 | kalium bichromicum trit. d4 | hepar sulfuris trit. d3 | silicea trit. d2 | mercurius bijodatus trit. d8,5,mixed,combination
+"azelastin, flutikazon",2,"azelastin, flutikazon",azelastin | flutikazon,2,mixed,combination
+"bakar-glukonat, gvožđe-glukonat hidrat, mangan-glukonat",3,"bakar-glukonat, gvožđe-glukonat hidrat, mangan-glukonat",bakar-glukonat | gvožđe-glukonat hidrat | mangan-glukonat,3,mixed,combination
+"benzidamin, cetilpiridin",2,"benzidamin, cetilpiridin",benzidamin | cetilpiridin,2,mixed,combination
+"benzil-nikotinat, kamfor, mentol, metil-salicilat",4,"benzil-nikotinat, kamfor, mentol, metil-salicilat",benzil-nikotinat | kamfor | mentol | metil-salicilat,4,mixed,combination
+"benzilpenicilin-kalijum, benzilpenicilin-prokain",2,"benzilpenicilin-kalijum, benzilpenicilin-prokain",benzilpenicilin-kalijum | benzilpenicilin-prokain,2,mixed,combination
+"benzokain, enoksolon, hlorheksidin",3,"benzokain, enoksolon, hlorheksidin",benzokain | enoksolon | hlorheksidin,3,mixed,combination
+"betametazon, gentamicin",2,"betametazon, gentamicin",betametazon | gentamicin,2,mixed,combination
+"betametazon, gentamicin, klotrimazol",3,"betametazon, gentamicin, klotrimazol",betametazon | gentamicin | klotrimazol,3,mixed,combination
+"betametazon, salicilna kiselina",2,"betametazon, salicilna kiselina",betametazon | salicilna kiselina,2,mixed,combination
+"bisoprolol, perindopril",2,"bisoprolol, perindopril",bisoprolol | perindopril,2,mixed,combination
+"brimonidin, brinzolamid",2,"brimonidin, brinzolamid",brimonidin | brinzolamid,2,mixed,combination
+"brinzolamid, timolol",2,"brinzolamid, timolol",brinzolamid | timolol,2,mixed,combination
+"bryonia trit. D2, gelsemium trit. D3, aconitum trit. D3, ipecacuanha trit. D3, eupatorium perfolatium trit. D1, phosporus trit. D5",6,"bryonia trit. d2, gelsemium trit. d3, aconitum trit. d3, ipecacuanha trit. d3, eupatorium perfolatium trit. d1, phosporus trit. d5",bryonia trit. d2 | gelsemium trit. d3 | aconitum trit. d3 | ipecacuanha trit. d3 | eupatorium perfolatium trit. d1 | phosporus trit. d5,6,mixed,combination
+"buprenorfin, nalokson",2,"buprenorfin, nalokson",buprenorfin | nalokson,2,mixed,combination
+"butilskopolamin, paracetamol",2,"butilskopolamin, paracetamol",butilskopolamin | paracetamol,2,mixed,combination
+"cardiospermum, galfimia glauca dil. D3, luffa operculata D4 trit.",3,"cardiospermum, galfimia glauca dil. d3, luffa operculata d4 trit.",cardiospermum | galfimia glauca dil. d3 | luffa operculata d4 trit.,3,mixed,combination
+"ceftolozan, tazobaktam",2,"ceftolozan, tazobaktam",ceftolozan | tazobaktam,2,mixed,combination
+"cijanokobalamin, kalcijum-pantotenat, nikotinamid, piridoksin, riboflavin, tiamin",6,"cijanokobalamin, kalcijum-pantotenat, nikotinamid, piridoksin, riboflavin, tiamin",cijanokobalamin | kalcijum-pantotenat | nikotinamid | piridoksin | riboflavin | tiamin,6,mixed,combination
+"cijanokobalamin, kalcijum-pantotenat, nikotinamid, piridoksin, tiamin, vitamini B- kompleksa",6,"cijanokobalamin, kalcijum-pantotenat, nikotinamid, piridoksin, tiamin, vitamini b- kompleksa",cijanokobalamin | kalcijum-pantotenat | nikotinamid | piridoksin | tiamin | vitamini b-kompleksa,6,mixed,combination
+"cijanokobalamin, lidokain, piridoksin, tiamin",4,"cijanokobalamin, lidokain, piridoksin, tiamin",cijanokobalamin | lidokain | piridoksin | tiamin,4,mixed,combination
+"cijanokobalamin, piridoksin, tiamin",3,"cijanokobalamin, piridoksin, tiamin",cijanokobalamin | piridoksin | tiamin,3,mixed,combination
+"cilastatin, imipenem",2,"cilastatin, imipenem",cilastatin | imipenem,2,mixed,combination
+"cilastatin, imipenem, relebaktam",3,"cilastatin, imipenem, relebaktam",cilastatin | imipenem | relebaktam,3,mixed,combination
+"cinarizin, piracetam",2,"cinarizin, piracetam",cinarizin | piracetam,2,mixed,combination
+"cinhokain, polikrezulen",2,"cinhokain, polikrezulen",cinhokain | polikrezulen,2,mixed,combination
+"dapagliflozin, metformin",2,"dapagliflozin, metformin",dapagliflozin | metformin,2,mixed,combination
+"deksketoprofen, tramadol",2,"deksketoprofen, tramadol",deksketoprofen | tramadol,2,mixed,combination
+"dekspantenol, hlorheksidin",2,"dekspantenol, hlorheksidin",dekspantenol | hlorheksidin,2,mixed,combination
+"dekstrometorfan, hlorfenamin, paracetamol, pseudoefedrin",4,"dekstrometorfan, hlorfenamin, paracetamol, pseudoefedrin",dekstrometorfan | hlorfenamin | paracetamol | pseudoefedrin,4,mixed,combination
+"dienogest, estradiol",2,"dienogest, estradiol",dienogest | estradiol,2,mixed,combination
+"donepezil, memantin",2,"donepezil, memantin",donepezil | memantin,2,mixed,combination
+"dorzolamid, timolol",2,"dorzolamid, timolol",dorzolamid | timolol,2,mixed,combination
+"drospirenon, etinilestradiol",2,"drospirenon, etinilestradiol",drospirenon | etinilestradiol,2,mixed,combination
+"enalapril, lerkanidipin",2,"enalapril, lerkanidipin",enalapril | lerkanidipin,2,mixed,combination
+"ergotamin, kamilofin, kofein, mekloksamin, propifenazon",5,"ergotamin, kamilofin, kofein, mekloksamin, propifenazon",ergotamin | kamilofin | kofein | mekloksamin | propifenazon,5,mixed,combination
+"etinilestradiol, levonorgestrel",2,"etinilestradiol, levonorgestrel",etinilestradiol | levonorgestrel,2,mixed,combination
+"faktor koagulacije II, humani, faktor koagulacije IX, faktor koagulacije VII, humani, faktor koagulacije X, humani, protein c, protein s",9,"faktor koagulacije ii, humani, faktor koagulacije ix, faktor koagulacije vii, humani, faktor koagulacije x, humani, protein c, protein s",faktor koagulacije ii | faktor koagulacije ix | faktor koagulacije vii | faktor koagulacije x | protein c | protein s,6,mixed,combination
+"faktor koagulacije VIII, humani, von Willebrand-ov faktor",3,"faktor koagulacije viii, humani, von willebrand-ov faktor",faktor koagulacije viii | von willebrand-ov faktor,2,mixed,combination
+"fenilefrin, gvaifenezin, paracetamol",3,"fenilefrin, gvaifenezin, paracetamol",fenilefrin | gvaifenezin | paracetamol,3,mixed,combination
+"fenilefrin, hlorfenamin, paracetamol",3,"fenilefrin, hlorfenamin, paracetamol",fenilefrin | hlorfenamin | paracetamol,3,mixed,combination
+"fenilefrin, paracetamol",2,"fenilefrin, paracetamol",fenilefrin | paracetamol,2,mixed,combination
+"flutikazon, vilanterol",2,"flutikazon, vilanterol",flutikazon | vilanterol,2,mixed,combination
+"glicin, L-alanin, L-arginin, L-fenilalanin, L-histidin, L-izoleucin, L-leucin, L-lizin, L- metionin, L-prolin, L-serin, L-treonin, L-triptofan, L-valin",14,"glicin, l-alanin, l-arginin, l-fenilalanin, l-histidin, l-izoleucin, l-leucin, l-lizin, l- metionin, l-prolin, l-serin, l-treonin, l-triptofan, l-valin",glicin | l-alanin | l-arginin | l-fenilalanin | l-histidin | l-izoleucin | l-leucin | l-lizin | l-metionin | l-prolin | l-serin | l-treonin | l-triptofan | l-valin,14,mixed,combination
+"glicin, kalcijum-hlorid, L-alanin, L-arginin, L-fenilalanin, L-histidin, L-izoleucin, L- leucin, L-lizin, L-metionin, L-prolin, L-serin, L-tirozin, L-treonin, L-triptofan, L- valin, magnezijum-hlorid, natrijum-hlorid, natrijum-laktat",19,"glicin, kalcijum-hlorid, l-alanin, l-arginin, l-fenilalanin, l-histidin, l-izoleucin, l- leucin, l-lizin, l-metionin, l-prolin, l-serin, l-tirozin, l-treonin, l-triptofan, l- valin, magnezijum-hlorid, natrijum-hlorid, natrijum-laktat",glicin | kalcijum-hlorid | l-alanin | l-arginin | l-fenilalanin | l-histidin | l-izoleucin | l-leucin | l-lizin | l-metionin | l-prolin | l-serin | l-tirozin | l-treonin | l-triptofan | l-valin | magnezijum-hlorid | natrijum-hlorid | natrijum-laktat,19,mixed,combination
+"glikopironijum bromid, indakaterol",2,"glikopironijum bromid, indakaterol",glikopironijum bromid | indakaterol,2,mixed,combination
+"glikopironijum bromid, indakaterol, mometazon",3,"glikopironijum bromid, indakaterol, mometazon",glikopironijum bromid | indakaterol | mometazon,3,mixed,combination
+"glukoza, kalcijum-hlorid, kalijum-hlorid, magnezijum-hlorid, natrijum- hidrogenkarbonat, natrijum-hlorid",6,"glukoza, kalcijum-hlorid, kalijum-hlorid, magnezijum-hlorid, natrijum- hidrogenkarbonat, natrijum-hlorid",glukoza | kalcijum-hlorid | kalijum-hlorid | magnezijum-hlorid | natrijum-hidrogenkarbonat | natrijum-hlorid,6,mixed,combination
+"glukoza, kalcijum-hlorid, magnezijum-hlorid, natrijum bikarbonat, natrijum-hlorid, natrijum-laktat",6,"glukoza, kalcijum-hlorid, magnezijum-hlorid, natrijum bikarbonat, natrijum-hlorid, natrijum-laktat",glukoza | kalcijum-hlorid | magnezijum-hlorid | natrijum bikarbonat | natrijum-hlorid | natrijum-laktat,6,mixed,combination
+"glukoza, kalcijum-hlorid, magnezijum-hlorid, natrijum-hidrogenkarbonat, natrijum- hlorid, natrijum-laktat",6,"glukoza, kalcijum-hlorid, magnezijum-hlorid, natrijum-hidrogenkarbonat, natrijum- hlorid, natrijum-laktat",glukoza | kalcijum-hlorid | magnezijum-hlorid | natrijum-hidrogenkarbonat | natrijum-hlorid | natrijum-laktat,6,mixed,combination
+"glukoza, kalcijum-hlorid, magnezijum-hlorid, natrijum-hlorid, natrijum-laktat",5,"glukoza, kalcijum-hlorid, magnezijum-hlorid, natrijum-hlorid, natrijum-laktat",glukoza | kalcijum-hlorid | magnezijum-hlorid | natrijum-hlorid | natrijum-laktat,5,mixed,combination
+"glukoza, natrijum-hlorid",2,"glukoza, natrijum-hlorid",glukoza | natrijum-hlorid,2,mixed,combination
+"gvožđe glukonat, folna kiselina",2,"gvožđe glukonat, folna kiselina",gvožđe glukonat | folna kiselina,2,mixed,combination
+"gvožđe, parenteralni preparati",2,"gvožđe, parenteralni preparati",gvožđe | parenteralni preparati,2,mixed,combination
+"hepatitis B, prečišćeni antigen",2,"hepatitis b, prečišćeni antigen",hepatitis b | prečišćeni antigen,2,mixed,combination
+"hidrohlorotiazid, lizinopril",2,"hidrohlorotiazid, lizinopril",hidrohlorotiazid | lizinopril,2,mixed,combination
+"hidrohlorotiazid, nebivolol",2,"hidrohlorotiazid, nebivolol",hidrohlorotiazid | nebivolol,2,mixed,combination
+"hidrohlorotiazid, ramipril",2,"hidrohlorotiazid, ramipril",hidrohlorotiazid | ramipril,2,mixed,combination
+"hidrokortizon, lidokain",2,"hidrokortizon, lidokain",hidrokortizon | lidokain,2,mixed,combination
+"histidin, ketoaminokiseline, lizin, tirozin, treonin, triptofan",6,"histidin, ketoaminokiseline, lizin, tirozin, treonin, triptofan",histidin | ketoaminokiseline | lizin | tirozin | treonin | triptofan,6,mixed,combination
+"hlorfenamin, natrijum-askorbat, paracetamol",3,"hlorfenamin, natrijum-askorbat, paracetamol",hlorfenamin | natrijum-askorbat | paracetamol,3,mixed,combination
+"hlorfenamin, paracetamol, pseudoefedrin",3,"hlorfenamin, paracetamol, pseudoefedrin",hlorfenamin | paracetamol | pseudoefedrin,3,mixed,combination
+"holekalciferol, kalcijum",2,"holekalciferol, kalcijum",holekalciferol | kalcijum,2,mixed,combination
+"ibuprofen, paracetamol",2,"ibuprofen, paracetamol",ibuprofen | paracetamol,2,mixed,combination
+"imunoglobulin, normalni humani za ekstravaskularnu primjenu",2,"imunoglobulin, normalni humani za ekstravaskularnu primjenu",imunoglobulin | normalni humani za ekstravaskularnu primjenu,2,mixed,combination
+"indakaterol, mometazon",2,"indakaterol, mometazon",indakaterol | mometazon,2,mixed,combination
+"indapamid, perindopril, rosuvastatin",3,"indapamid, perindopril, rosuvastatin",indapamid | perindopril | rosuvastatin,3,mixed,combination
+"influenca, inaktivisana, fragmentisani virus ili površinski antigen",3,"influenca, inaktivisana, fragmentisani virus ili površinski antigen",influenca | inaktivisana | fragmentisani virus ili površinski antigen,3,mixed,combination
+"insulin aspart, insulin degludek",2,"insulin aspart, insulin degludek",insulin aspart | insulin degludek,2,mixed,combination
+"insulin degludek, liraglutid",2,"insulin degludek, liraglutid",insulin degludek | liraglutid,2,mixed,combination
+"ipratropijum bromid, salbutamol",2,"ipratropijum bromid, salbutamol",ipratropijum bromid | salbutamol,2,mixed,combination
+"kalcijum karbonat, magnezijum karbonat, teški",3,"kalcijum karbonat, magnezijum karbonat, teški",kalcijum karbonat | magnezijum karbonat | teški,3,mixed,combination
+"kalcijum-fosfat, kalcijum-karbonat, kamilica, magnezijum-fosfat, željezo-fosfat",5,"kalcijum-fosfat, kalcijum-karbonat, kamilica, magnezijum-fosfat, željezo-fosfat",kalcijum-fosfat | kalcijum-karbonat | kamilica | magnezijum-fosfat | željezo-fosfat,5,mixed,combination
+"kalcijum-hlorid, kalijum-hlorid, natrijum-hlorid",3,"kalcijum-hlorid, kalijum-hlorid, natrijum-hlorid",kalcijum-hlorid | kalijum-hlorid | natrijum-hlorid,3,mixed,combination
+"kalcijum-hlorid, kalijum-hlorid, natrijum-hlorid, natrijum-laktat",4,"kalcijum-hlorid, kalijum-hlorid, natrijum-hlorid, natrijum-laktat",kalcijum-hlorid | kalijum-hlorid | natrijum-hlorid | natrijum-laktat,4,mixed,combination
+"kalijum-citrat, limunska kiselina",2,"kalijum-citrat, limunska kiselina",kalijum-citrat | limunska kiselina,2,mixed,combination
+"kodein, kofein, paracetamol",3,"kodein, kofein, paracetamol",kodein | kofein | paracetamol,3,mixed,combination
+"kodein, kofein, paracetamol, propifenazon",4,"kodein, kofein, paracetamol, propifenazon",kodein | kofein | paracetamol | propifenazon,4,mixed,combination
+"kofein, paracetamol",2,"kofein, paracetamol",kofein | paracetamol,2,mixed,combination
+"kofein, paracetamol, propifenazon",3,"kofein, paracetamol, propifenazon",kofein | paracetamol | propifenazon,3,mixed,combination
+"kombinovana vakcina protiv morbila, parotitisa i rubeole, živa, atenuisana",4,"kombinovana vakcina protiv morbila, parotitisa i rubeole, živa, atenuisana",kombinovana vakcina protiv morbila | parotitisa i rubeole | živa | atenuisana,4,mixed,combination
+"ksilometazolin, lizozim",2,"ksilometazolin, lizozim",ksilometazolin | lizozim,2,mixed,combination
+"lidokain, nifedipin",2,"lidokain, nifedipin",lidokain | nifedipin,2,mixed,combination
+"lizozim, piridoksin",2,"lizozim, piridoksin",lizozim | piridoksin,2,mixed,combination
+"meningokokus A, C, Y, W-135, četverovalentni prečišćeni polisaharidni antigen konjugovani",5,"meningokokus a, c, y, w-135, četverovalentni prečišćeni polisaharidni antigen konjugovani",meningokokus a | c | y | w-135 | četverovalentni prečišćeni polisaharidni antigen konjugovani,5,mixed,combination
+"mentol, metil-salicilat, terpentinsko ulje, ulje eukaliptusa",4,"mentol, metil-salicilat, terpentinsko ulje, ulje eukaliptusa",mentol | metil-salicilat | terpentinsko ulje | ulje eukaliptusa,4,mixed,combination
+"metenkefalin, tridekaktid",2,"metenkefalin, tridekaktid",metenkefalin | tridekaktid,2,mixed,combination
+"metformin, sitagliptin",2,"metformin, sitagliptin",metformin | sitagliptin,2,mixed,combination
+"metformin, vildagliptin",2,"metformin, vildagliptin",metformin | vildagliptin,2,mixed,combination
+"nalokson, oksikodon",2,"nalokson, oksikodon",nalokson | oksikodon,2,mixed,combination
+"natrijum-valproat, valproinska kiselina",2,"natrijum-valproat, valproinska kiselina",natrijum-valproat | valproinska kiselina,2,mixed,combination
+"olodaterol, tiotropijum-bromid",2,"olodaterol, tiotropijum-bromid",olodaterol | tiotropijum-bromid,2,mixed,combination
+"paracetamol, pseudoefedrin",2,"paracetamol, pseudoefedrin",paracetamol | pseudoefedrin,2,mixed,combination
+"pertuzumab, trastuzumab",2,"pertuzumab, trastuzumab",pertuzumab | trastuzumab,2,mixed,combination
+"piperacilin, tazobaktam",2,"piperacilin, tazobaktam",piperacilin | tazobaktam,2,mixed,combination
+"pneumokokus, prečišćeni polisaharidni antigen",2,"pneumokokus, prečišćeni polisaharidni antigen",pneumokokus | prečišćeni polisaharidni antigen,2,mixed,combination
+"pseudoefedrin, triprolidin",2,"pseudoefedrin, triprolidin",pseudoefedrin | triprolidin,2,mixed,combination
+"rosuvastatin, valsartan",2,"rosuvastatin, valsartan",rosuvastatin | valsartan,2,mixed,combination
+"rota virus, petovalentni, živi, ",4,"rota virus, petovalentni, živi,",rota virus | petovalentni | živi,3,mixed,combination
+"rota virus, živi, atenuisani",3,"rota virus, živi, atenuisani",rota virus | živi | atenuisani,3,mixed,combination
+"sakubitril, valsartan",2,"sakubitril, valsartan",sakubitril | valsartan,2,mixed,combination
+"sojino ulje, trigleceridi, maslinovo ulje, riblje ulje sa omega 3 kiselinama (masne emulzije)",4,"sojino ulje, trigleceridi, maslinovo ulje, riblje ulje sa omega 3 kiselinama (masne emulzije)",sojino ulje | trigleceridi | maslinovo ulje | riblje ulje sa omega 3 kiselinama (masne emulzije),4,mixed,combination
+"solifenacin, tamsulosin",2,"solifenacin, tamsulosin",solifenacin | tamsulosin,2,mixed,combination
+"suhi ekstrakt korijena odoljena, suhi ekstrakt pasiflore",2,"suhi ekstrakt korijena odoljena, suhi ekstrakt pasiflore",suhi ekstrakt korijena odoljena | suhi ekstrakt pasiflore,2,mixed,combination
+"suhi ekstrakt korjena odoljena, suhi ekstrakt lista matičnjaka, suhi ekstrakt lista pitome nane",3,"suhi ekstrakt korjena odoljena, suhi ekstrakt lista matičnjaka, suhi ekstrakt lista pitome nane",suhi ekstrakt korjena odoljena | suhi ekstrakt lista matičnjaka | suhi ekstrakt lista pitome nane,3,mixed,combination
+"sulfametoksazol, trimetoprim",2,"sulfametoksazol, trimetoprim",sulfametoksazol | trimetoprim,2,mixed,combination
+"tečni ekstrakt cvijeta kamilice, tečni ekstrakt gorke ognjice, tečni ekstrakt herbe rosopasa, tečni ekstrakt korijena anđelike, tečni ekstrakt korijena sladića, tečni ekstrakt lista matičnjaka, tečni ekstrakt lista pitome nane, tečni ekstrakt ploda kima, tečni ekstrakt ploda sikavice",9,"tečni ekstrakt cvijeta kamilice, tečni ekstrakt gorke ognjice, tečni ekstrakt herbe rosopasa, tečni ekstrakt korijena anđelike, tečni ekstrakt korijena sladića, tečni ekstrakt lista matičnjaka, tečni ekstrakt lista pitome nane, tečni ekstrakt ploda kima, tečni ekstrakt ploda sikavice",tečni ekstrakt cvijeta kamilice | tečni ekstrakt gorke ognjice | tečni ekstrakt herbe rosopasa | tečni ekstrakt korijena anđelike | tečni ekstrakt korijena sladića | tečni ekstrakt lista matičnjaka | tečni ekstrakt lista pitome nane | tečni ekstrakt ploda kima | tečni ekstrakt ploda sikavice,9,mixed,combination
+"tečni ekstrakt korijena bijelog sljeza, tečni ekstrakt timijana",2,"tečni ekstrakt korijena bijelog sljeza, tečni ekstrakt timijana",tečni ekstrakt korijena bijelog sljeza | tečni ekstrakt timijana,2,mixed,combination
+"vakcina protiv difterije, hemofilus influence B, pertusisa, poliomijelitisa, tetanusa",5,"vakcina protiv difterije, hemofilus influence b, pertusisa, poliomijelitisa, tetanusa",vakcina protiv difterije | hemofilus influence b | pertusisa | poliomijelitisa | tetanusa,5,mixed,combination
+"vakcina protiv difterije, hemofilus influence B, pertusisa, poliomijelitisa, tetanusa, hepatitisa B",6,"vakcina protiv difterije, hemofilus influence b, pertusisa, poliomijelitisa, tetanusa, hepatitisa b",vakcina protiv difterije | hemofilus influence b | pertusisa | poliomijelitisa | tetanusa | hepatitisa b,6,mixed,combination
+"vakcina protiv difterije, pertusisa, poliomijelitisa, tetanusa",4,"vakcina protiv difterije, pertusisa, poliomijelitisa, tetanusa",vakcina protiv difterije | pertusisa | poliomijelitisa | tetanusa,4,mixed,combination
+"vakcina protiv varičele, živa",2,"vakcina protiv varičele, živa",vakcina protiv varičele | živa,2,mixed,combination
+"vodeno-etanolni ekstrakt herbe zlatice, herbe gusije trave i herbe rastavića",2,"vodeno-etanolni ekstrakt herbe zlatice, herbe gusije trave i herbe rastavića",vodeno-etanolni ekstrakt herbe zlatice | herbe gusije trave i herbe rastavića,2,mixed,combination

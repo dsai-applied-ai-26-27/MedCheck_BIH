@@ -1,0 +1,564 @@
+entry,n_ingredients,entry_norm,components,n_components,split,entry_type
+"2,4-dihlorbenzil alkohol, amilmetakrezol",2,"2,4-dihlorbenzil alkohol, amilmetakrezol","2,4-dihlorbenzil alkohol | amilmetakrezol",2,dev,combination
+"2,4-dihlorbenzil alkohol, amilmetakrezol, levomentol",3,"2,4-dihlorbenzil alkohol, amilmetakrezol, levomentol","2,4-dihlorbenzil alkohol | amilmetakrezol | levomentol",3,dev,combination
+AQUA BIDEST.,1,aqua bidest.,aqua bidest.,1,dev,single
+BCG vakcina,1,bcg vakcina,bcg vakcina,1,dev,single
+"abakavir, dolutegravir, lamivudin",3,"abakavir, dolutegravir, lamivudin",abakavir | dolutegravir | lamivudin,3,dev,combination
+"abakavir, lamivudin",2,"abakavir, lamivudin",abakavir | lamivudin,2,dev,combination
+abemaciklib,1,abemaciklib,abemaciklib,1,dev,single
+abirateron,1,abirateron,abirateron,1,dev,single
+aceklofenak,1,aceklofenak,aceklofenak,1,dev,single
+acemetacin,1,acemetacin,acemetacin,1,dev,single
+acenokumarol,1,acenokumarol,acenokumarol,1,dev,single
+acetilcistein,1,acetilcistein,acetilcistein,1,dev,single
+acetilsalicilna kiselina,1,acetilsalicilna kiselina,acetilsalicilna kiselina,1,dev,single
+aciklovir,1,aciklovir,aciklovir,1,dev,single
+adalimumab,1,adalimumab,adalimumab,1,dev,single
+adapalen,1,adapalen,adapalen,1,dev,single
+"adapalen, benzoil-peroksid",2,"adapalen, benzoil-peroksid",adapalen | benzoil-peroksid,2,dev,combination
+"adrenalin (epinefrin), artikain",2,"adrenalin (epinefrin), artikain",adrenalin (epinefrin) | artikain,2,dev,combination
+agalzidaza alfa,1,agalzidaza alfa,agalzidaza alfa,1,dev,single
+agalzidaza beta,1,agalzidaza beta,agalzidaza beta,1,dev,single
+akalabrutinib,1,akalabrutinib,akalabrutinib,1,dev,single
+aklidinijum,1,aklidinijum,aklidinijum,1,dev,single
+"aklidinijum bromid, formoterol",2,"aklidinijum bromid, formoterol",aklidinijum bromid | formoterol,2,dev,combination
+aksitinib,1,aksitinib,aksitinib,1,dev,single
+aktivni medicinski ugalj,1,aktivni medicinski ugalj,aktivni medicinski ugalj,1,dev,single
+alemtuzumab,1,alemtuzumab,alemtuzumab,1,dev,single
+alendronska kiselina,1,alendronska kiselina,alendronska kiselina,1,dev,single
+alglukozidaza alfa,1,alglukozidaza alfa,alglukozidaza alfa,1,dev,single
+alirokumab,1,alirokumab,alirokumab,1,dev,single
+alklometazon,1,alklometazon,alklometazon,1,dev,single
+alpelisib,1,alpelisib,alpelisib,1,dev,single
+alteplaza,1,alteplaza,alteplaza,1,dev,single
+aluminijum magnezijum silikat,1,aluminijum magnezijum silikat,aluminijum magnezijum silikat,1,dev,single
+amantadin,1,amantadin,amantadin,1,dev,single
+ambroksol,1,ambroksol,ambroksol,1,dev,single
+amfotericin B,1,amfotericin b,amfotericin b,1,dev,single
+amikacin,1,amikacin,amikacin,1,dev,single
+aminofilin,1,aminofilin,aminofilin,1,dev,single
+amlodipin,1,amlodipin,amlodipin,1,dev,single
+"amlodipin, hidrohlorotiazid, olmesartan medoksomil",3,"amlodipin, hidrohlorotiazid, olmesartan medoksomil",amlodipin | hidrohlorotiazid | olmesartan medoksomil,3,dev,combination
+"amlodipin, hidrohlorotiazid, valsartan",3,"amlodipin, hidrohlorotiazid, valsartan",amlodipin | hidrohlorotiazid | valsartan,3,dev,combination
+"amlodipin, indapamid, perindopril",3,"amlodipin, indapamid, perindopril",amlodipin | indapamid | perindopril,3,dev,combination
+"amlodipin, olmesartan medoksomil",2,"amlodipin, olmesartan medoksomil",amlodipin | olmesartan medoksomil,2,dev,combination
+"amlodipin, perindopril",2,"amlodipin, perindopril",amlodipin | perindopril,2,dev,combination
+"amlodipin, valsartan",2,"amlodipin, valsartan",amlodipin | valsartan,2,dev,combination
+amoksicilin,1,amoksicilin,amoksicilin,1,dev,single
+amorolfin,1,amorolfin,amorolfin,1,dev,single
+ampicilin,1,ampicilin,ampicilin,1,dev,single
+"ampicilin, sulbaktam",2,"ampicilin, sulbaktam",ampicilin | sulbaktam,2,dev,combination
+anagrelid,1,anagrelid,anagrelid,1,dev,single
+anastrozol,1,anastrozol,anastrozol,1,dev,single
+apalutamid,1,apalutamid,apalutamid,1,dev,single
+apiksaban,1,apiksaban,apiksaban,1,dev,single
+aripiprazol,1,aripiprazol,aripiprazol,1,dev,single
+asciminib,1,asciminib,asciminib,1,dev,single
+asfotaza alfa,1,asfotaza alfa,asfotaza alfa,1,dev,single
+atenolol,1,atenolol,atenolol,1,dev,single
+atezolizumab,1,atezolizumab,atezolizumab,1,dev,single
+atropin,1,atropin,atropin,1,dev,single
+avelumab,1,avelumab,avelumab,1,dev,single
+"avibaktam, ceftazidim",2,"avibaktam, ceftazidim",avibaktam | ceftazidim,2,dev,combination
+azacitidin,1,azacitidin,azacitidin,1,dev,single
+azatioprin,1,azatioprin,azatioprin,1,dev,single
+"bacitracin, neomicin",2,"bacitracin, neomicin",bacitracin | neomicin,2,dev,combination
+baklofen,1,baklofen,baklofen,1,dev,single
+beklometazon,1,beklometazon,beklometazon,1,dev,single
+"beklometazon, formoterol",2,"beklometazon, formoterol",beklometazon | formoterol,2,dev,combination
+"beklometazon, formoterol, glikopironijum bromid",3,"beklometazon, formoterol, glikopironijum bromid",beklometazon | formoterol | glikopironijum bromid,3,dev,combination
+bendamustin,1,bendamustin,bendamustin,1,dev,single
+"benfotiamin, piridoksin",2,"benfotiamin, piridoksin",benfotiamin | piridoksin,2,dev,combination
+"benzerazid, levodopa",2,"benzerazid, levodopa",benzerazid | levodopa,2,dev,combination
+benzidamin,1,benzidamin,benzidamin,1,dev,single
+"benzilpenicilin-natrijum, benzilpenicilin-prokain",2,"benzilpenicilin-natrijum, benzilpenicilin-prokain",benzilpenicilin-natrijum | benzilpenicilin-prokain,2,dev,combination
+"benzoil-peroksid, klindamicin",2,"benzoil-peroksid, klindamicin",benzoil-peroksid | klindamicin,2,dev,combination
+berotralstat,1,berotralstat,berotralstat,1,dev,single
+betahistin,1,betahistin,betahistin,1,dev,single
+betaksolol,1,betaksolol,betaksolol,1,dev,single
+bifonazol,1,bifonazol,bifonazol,1,dev,single
+bikalutamid,1,bikalutamid,bikalutamid,1,dev,single
+biperiden,1,biperiden,biperiden,1,dev,single
+bisakodil,1,bisakodil,bisakodil,1,dev,single
+bizmut subcitrat,1,bizmut subcitrat,bizmut subcitrat,1,dev,single
+bortezomib,1,bortezomib,bortezomib,1,dev,single
+bosentan,1,bosentan,bosentan,1,dev,single
+bosutinib,1,bosutinib,bosutinib,1,dev,single
+botulinski toksin,1,botulinski toksin,botulinski toksin,1,dev,single
+brentuksimab vedotin,1,brentuksimab vedotin,brentuksimab vedotin,1,dev,single
+brimonidin,1,brimonidin,brimonidin,1,dev,single
+brivaracetam,1,brivaracetam,brivaracetam,1,dev,single
+brolucizumab,1,brolucizumab,brolucizumab,1,dev,single
+bromokriptin,1,bromokriptin,bromokriptin,1,dev,single
+budesonid,1,budesonid,budesonid,1,dev,single
+"budesonid, formoterol",2,"budesonid, formoterol",budesonid | formoterol,2,dev,combination
+buprenorfin,1,buprenorfin,buprenorfin,1,dev,single
+bupropion,1,bupropion,bupropion,1,dev,single
+burosumab,1,burosumab,burosumab,1,dev,single
+butamirat,1,butamirat,butamirat,1,dev,single
+butilskopolamin,1,butilskopolamin,butilskopolamin,1,dev,single
+cefaklor,1,cefaklor,cefaklor,1,dev,single
+cefaleksin,1,cefaleksin,cefaleksin,1,dev,single
+cefazolin,1,cefazolin,cefazolin,1,dev,single
+cefepim,1,cefepim,cefepim,1,dev,single
+cefiksim,1,cefiksim,cefiksim,1,dev,single
+cefpodoksim,1,cefpodoksim,cefpodoksim,1,dev,single
+ceftazidim,1,ceftazidim,ceftazidim,1,dev,single
+cefuroksim,1,cefuroksim,cefuroksim,1,dev,single
+celekoksib,1,celekoksib,celekoksib,1,dev,single
+cetirizin,1,cetirizin,cetirizin,1,dev,single
+cetuksimab,1,cetuksimab,cetuksimab,1,dev,single
+ciklofosfamid,1,ciklofosfamid,ciklofosfamid,1,dev,single
+ciklosporin,1,ciklosporin,ciklosporin,1,dev,single
+cinarizin,1,cinarizin,cinarizin,1,dev,single
+"cinnabaris trit. D3, Echinacea trit. D1, hydrastis trit. D3, kalium bichromicum trit. D3",4,"cinnabaris trit. d3, echinacea trit. d1, hydrastis trit. d3, kalium bichromicum trit. d3",cinnabaris trit. d3 | echinacea trit. d1 | hydrastis trit. d3 | kalium bichromicum trit. d3,4,dev,combination
+ciprofloksacin,1,ciprofloksacin,ciprofloksacin,1,dev,single
+"ciprofloksacin, fluocinolon acetonid",2,"ciprofloksacin, fluocinolon acetonid",ciprofloksacin | fluocinolon acetonid,2,dev,combination
+ciproteron,1,ciproteron,ciproteron,1,dev,single
+"ciproteron, etinilestradiol",2,"ciproteron, etinilestradiol",ciproteron | etinilestradiol,2,dev,combination
+cisplatin,1,cisplatin,cisplatin,1,dev,single
+dabigatran eteksilat,1,dabigatran eteksilat,dabigatran eteksilat,1,dev,single
+dalteparin,1,dalteparin,dalteparin,1,dev,single
+daratumumab,1,daratumumab,daratumumab,1,dev,single
+darbepoetin alfa,1,darbepoetin alfa,darbepoetin alfa,1,dev,single
+darolutamid,1,darolutamid,darolutamid,1,dev,single
+dasatinib,1,dasatinib,dasatinib,1,dev,single
+deferasiroks,1,deferasiroks,deferasiroks,1,dev,single
+deksametazon,1,deksametazon,deksametazon,1,dev,single
+"deksametazon, neomicin",2,"deksametazon, neomicin",deksametazon | neomicin,2,dev,combination
+"deksametazon, neomicin, polimiksin B",3,"deksametazon, neomicin, polimiksin b",deksametazon | neomicin | polimiksin b,3,dev,combination
+"deksametazon, neomicin, polimiksin B sulfat",3,"deksametazon, neomicin, polimiksin b sulfat",deksametazon | neomicin | polimiksin b sulfat,3,dev,combination
+"deksametazon, tobramicin",2,"deksametazon, tobramicin",deksametazon | tobramicin,2,dev,combination
+deksketoprofen,1,deksketoprofen,deksketoprofen,1,dev,single
+deksmedetomidin,1,deksmedetomidin,deksmedetomidin,1,dev,single
+dekspantenol,1,dekspantenol,dekspantenol,1,dev,single
+"dekspantenol, dimetilsulfoksid, heparin",3,"dekspantenol, dimetilsulfoksid, heparin",dekspantenol | dimetilsulfoksid | heparin,3,dev,combination
+"dekspantenol, heparin",2,"dekspantenol, heparin",dekspantenol | heparin,2,dev,combination
+"dekspantenol, ksilometazolin",2,"dekspantenol, ksilometazolin",dekspantenol | ksilometazolin,2,dev,combination
+denosumab,1,denosumab,denosumab,1,dev,single
+"destilat mješavine pročišćenih eteričnih ulja eukaliptusa, slatke naranče, mirte i limuna",3,"destilat mješavine pročišćenih eteričnih ulja eukaliptusa, slatke naranče, mirte i limuna",destilat mješavine pročišćenih eteričnih ulja eukaliptusa | slatke naranče | mirte i limuna,3,dev,combination
+diazepam,1,diazepam,diazepam,1,dev,single
+"diflukortolon, izokonazol",2,"diflukortolon, izokonazol",diflukortolon | izokonazol,2,dev,combination
+diltiazem,1,diltiazem,diltiazem,1,dev,single
+dimenhidrinat,1,dimenhidrinat,dimenhidrinat,1,dev,single
+dimetinden,1,dimetinden,dimetinden,1,dev,single
+dinoproston,1,dinoproston,dinoproston,1,dev,single
+diosmin,1,diosmin,diosmin,1,dev,single
+"diosmin, hesperidin",2,"diosmin, hesperidin",diosmin | hesperidin,2,dev,combination
+doksiciklin,1,doksiciklin,doksiciklin,1,dev,single
+doksorubicin,1,doksorubicin,doksorubicin,1,dev,single
+dolutegravir,1,dolutegravir,dolutegravir,1,dev,single
+"dolutegravir, lamivudin",2,"dolutegravir, lamivudin",dolutegravir | lamivudin,2,dev,combination
+domperidon,1,domperidon,domperidon,1,dev,single
+dopamin,1,dopamin,dopamin,1,dev,single
+doravirin,1,doravirin,doravirin,1,dev,single
+"doravirin, lamivudin, tenofovir disoproksil",3,"doravirin, lamivudin, tenofovir disoproksil",doravirin | lamivudin | tenofovir disoproksil,3,dev,combination
+dornaza alfa,1,dornaza alfa,dornaza alfa,1,dev,single
+dulaglutid,1,dulaglutid,dulaglutid,1,dev,single
+duloksetin,1,duloksetin,duloksetin,1,dev,single
+durvalumab,1,durvalumab,durvalumab,1,dev,single
+dutasterid,1,dutasterid,dutasterid,1,dev,single
+"dutasterid, tamsulosin",2,"dutasterid, tamsulosin",dutasterid | tamsulosin,2,dev,combination
+edoksaban,1,edoksaban,edoksaban,1,dev,single
+eftrenonakog alfa,1,eftrenonakog alfa,eftrenonakog alfa,1,dev,single
+ekstrakt ploda testeraste palme,1,ekstrakt ploda testeraste palme,ekstrakt ploda testeraste palme,1,dev,single
+emicizumab,1,emicizumab,emicizumab,1,dev,single
+empagliflozin,1,empagliflozin,empagliflozin,1,dev,single
+"emtricitabin, rilvipirin, tenofovir disoproksil",3,"emtricitabin, rilvipirin, tenofovir disoproksil",emtricitabin | rilvipirin | tenofovir disoproksil,3,dev,combination
+"emtricitabin, tenofovir disoproksil",2,"emtricitabin, tenofovir disoproksil",emtricitabin | tenofovir disoproksil,2,dev,combination
+enalapril,1,enalapril,enalapril,1,dev,single
+"enalapril, hidrohlorotiazid",2,"enalapril, hidrohlorotiazid",enalapril | hidrohlorotiazid,2,dev,combination
+enoksaparin,1,enoksaparin,enoksaparin,1,dev,single
+entekavir,1,entekavir,entekavir,1,dev,single
+epirubicin,1,epirubicin,epirubicin,1,dev,single
+eplerenon,1,eplerenon,eplerenon,1,dev,single
+epoetin beta,1,epoetin beta,epoetin beta,1,dev,single
+eptakog alfa,1,eptakog alfa,eptakog alfa,1,dev,single
+"ergokalciferol, vitamin A",2,"ergokalciferol, vitamin a",ergokalciferol | vitamin a,2,dev,combination
+eritromicin,1,eritromicin,eritromicin,1,dev,single
+erlotinib,1,erlotinib,erlotinib,1,dev,single
+ertapenem,1,ertapenem,ertapenem,1,dev,single
+"escin, esencijalni fosfolipidi, heparin",3,"escin, esencijalni fosfolipidi, heparin",escin | esencijalni fosfolipidi | heparin,3,dev,combination
+escitalopram,1,escitalopram,escitalopram,1,dev,single
+esencijalni fosfolipidi,1,esencijalni fosfolipidi,esencijalni fosfolipidi,1,dev,single
+estradiol,1,estradiol,estradiol,1,dev,single
+etamsilat,1,etamsilat,etamsilat,1,dev,single
+"etinilestradiol, gestoden",2,"etinilestradiol, gestoden",etinilestradiol | gestoden,2,dev,combination
+etofenamat,1,etofenamat,etofenamat,1,dev,single
+etopozid,1,etopozid,etopozid,1,dev,single
+faricimab,1,faricimab,faricimab,1,dev,single
+febuksostat,1,febuksostat,febuksostat,1,dev,single
+feksofenadin,1,feksofenadin,feksofenadin,1,dev,single
+"fenilefrin, ibuprofen",2,"fenilefrin, ibuprofen",fenilefrin | ibuprofen,2,dev,combination
+fentanil,1,fentanil,fentanil,1,dev,single
+fentikonazol,1,fentikonazol,fentikonazol,1,dev,single
+filgrastim,1,filgrastim,filgrastim,1,dev,single
+finasterid,1,finasterid,finasterid,1,dev,single
+fingolimod,1,fingolimod,fingolimod,1,dev,single
+fludarabin,1,fludarabin,fludarabin,1,dev,single
+flufenazin,1,flufenazin,flufenazin,1,dev,single
+flukonazol,1,flukonazol,flukonazol,1,dev,single
+fluocinolon acetonid,1,fluocinolon acetonid,fluocinolon acetonid,1,dev,single
+"fluocinolon acetonid, neomicin",2,"fluocinolon acetonid, neomicin",fluocinolon acetonid | neomicin,2,dev,combination
+fluoksetin,1,fluoksetin,fluoksetin,1,dev,single
+flurbiprofen,1,flurbiprofen,flurbiprofen,1,dev,single
+flutikazon,1,flutikazon,flutikazon,1,dev,single
+"flutikazon, formoterol",2,"flutikazon, formoterol",flutikazon | formoterol,2,dev,combination
+"flutikazon, salmeterol",2,"flutikazon, salmeterol",flutikazon | salmeterol,2,dev,combination
+folitropin alfa,1,folitropin alfa,folitropin alfa,1,dev,single
+"folitropin alfa, lutropin alfa",2,"folitropin alfa, lutropin alfa",folitropin alfa | lutropin alfa,2,dev,combination
+folna kiselina,1,folna kiselina,folna kiselina,1,dev,single
+fondaparinuks,1,fondaparinuks,fondaparinuks,1,dev,single
+formoterol,1,formoterol,formoterol,1,dev,single
+fosfomicin,1,fosfomicin,fosfomicin,1,dev,single
+fosinopril,1,fosinopril,fosinopril,1,dev,single
+"fosinopril, hidrohlorotiazid",2,"fosinopril, hidrohlorotiazid",fosinopril | hidrohlorotiazid,2,dev,combination
+frukvintinib,1,frukvintinib,frukvintinib,1,dev,single
+fulvestrant,1,fulvestrant,fulvestrant,1,dev,single
+fusidinska kiselina,1,fusidinska kiselina,fusidinska kiselina,1,dev,single
+gabapentin,1,gabapentin,gabapentin,1,dev,single
+gadobenat,1,gadobenat,gadobenat,1,dev,single
+gadobutrol,1,gadobutrol,gadobutrol,1,dev,single
+gadoksetinska kiselina,1,gadoksetinska kiselina,gadoksetinska kiselina,1,dev,single
+gefitinib,1,gefitinib,gefitinib,1,dev,single
+gemcitabin,1,gemcitabin,gemcitabin,1,dev,single
+gentamicin,1,gentamicin,gentamicin,1,dev,single
+"ginkgo biloba, list",2,"ginkgo biloba, list",ginkgo biloba | list,2,dev,combination
+glatiramer acetat,1,glatiramer acetat,glatiramer acetat,1,dev,single
+"glekaprevir, pibrentasvir",2,"glekaprevir, pibrentasvir",glekaprevir | pibrentasvir,2,dev,combination
+glibenklamid,1,glibenklamid,glibenklamid,1,dev,single
+glikopironijum bromid,1,glikopironijum bromid,glikopironijum bromid,1,dev,single
+glimepirid,1,glimepirid,glimepirid,1,dev,single
+glukagon,1,glukagon,glukagon,1,dev,single
+glukozamin,1,glukozamin,glukozamin,1,dev,single
+goserelin,1,goserelin,goserelin,1,dev,single
+guselkumab,1,guselkumab,guselkumab,1,dev,single
+gusti ekstrakt islandskog lišaja,1,gusti ekstrakt islandskog lišaja,gusti ekstrakt islandskog lišaja,1,dev,single
+gvožđe,1,gvožđe,gvožđe,1,dev,single
+gvožđe (II)-fumarat,1,gvožđe (ii)-fumarat,gvožđe (ii)-fumarat,1,dev,single
+gvožđe (III) hidroksid-polimaltozni kompleks,1,gvožđe (iii) hidroksid-polimaltozni kompleks,gvožđe (iii) hidroksid-polimaltozni kompleks,1,dev,single
+heksetidin,1,heksetidin,heksetidin,1,dev,single
+heparin,1,heparin,heparin,1,dev,single
+"hepatitis B imunoglobulin, humani",2,"hepatitis b imunoglobulin, humani",hepatitis b imunoglobulin,1,dev,single
+hidrohlorotiazid,1,hidrohlorotiazid,hidrohlorotiazid,1,dev,single
+"hidrohlorotiazid, irbesartan",2,"hidrohlorotiazid, irbesartan",hidrohlorotiazid | irbesartan,2,dev,combination
+"hidrohlorotiazid, losartan",2,"hidrohlorotiazid, losartan",hidrohlorotiazid | losartan,2,dev,combination
+"hidrohlorotiazid, olmesartan medoksomil",2,"hidrohlorotiazid, olmesartan medoksomil",hidrohlorotiazid | olmesartan medoksomil,2,dev,combination
+"hidrohlorotiazid, telmisartan",2,"hidrohlorotiazid, telmisartan",hidrohlorotiazid | telmisartan,2,dev,combination
+"hidrohlorotiazid, valsartan",2,"hidrohlorotiazid, valsartan",hidrohlorotiazid | valsartan,2,dev,combination
+hidrokortizon,1,hidrokortizon,hidrokortizon,1,dev,single
+"hidrokortizon, oksitetraciklin",2,"hidrokortizon, oksitetraciklin",hidrokortizon | oksitetraciklin,2,dev,combination
+hidromorfon,1,hidromorfon,hidromorfon,1,dev,single
+hidrotalcit,1,hidrotalcit,hidrotalcit,1,dev,single
+himekromon,1,himekromon,himekromon,1,dev,single
+hioscin butilbromid,1,hioscin butilbromid,hioscin butilbromid,1,dev,single
+hloramfenikol,1,hloramfenikol,hloramfenikol,1,dev,single
+hloropiramin,1,hloropiramin,hloropiramin,1,dev,single
+hlorpromazin,1,hlorpromazin,hlorpromazin,1,dev,single
+humani menopauzalni gonadotrofin,1,humani menopauzalni gonadotrofin,humani menopauzalni gonadotrofin,1,dev,single
+ibandronska kiselina,1,ibandronska kiselina,ibandronska kiselina,1,dev,single
+ibrutinib,1,ibrutinib,ibrutinib,1,dev,single
+ibuprofen,1,ibuprofen,ibuprofen,1,dev,single
+"ibuprofen, levomentol",2,"ibuprofen, levomentol",ibuprofen | levomentol,2,dev,combination
+"ibuprofen, mentol",2,"ibuprofen, mentol",ibuprofen | mentol,2,dev,combination
+"ibuprofen, pseudoefedrin",2,"ibuprofen, pseudoefedrin",ibuprofen | pseudoefedrin,2,dev,combination
+icatibant,1,icatibant,icatibant,1,dev,single
+idursulfase,1,idursulfase,idursulfase,1,dev,single
+ifosfamid,1,ifosfamid,ifosfamid,1,dev,single
+"ihtamol, mentol, monohlorkarvakrol",3,"ihtamol, mentol, monohlorkarvakrol",ihtamol | mentol | monohlorkarvakrol,3,dev,combination
+"ikodekstrin, kalcijum-hlorid, magnezijum-hlorid, natrijum-hlorid, natrijum-laktat",5,"ikodekstrin, kalcijum-hlorid, magnezijum-hlorid, natrijum-hlorid, natrijum-laktat",ikodekstrin | kalcijum-hlorid | magnezijum-hlorid | natrijum-hlorid | natrijum-laktat,5,dev,combination
+iksazomib,1,iksazomib,iksazomib,1,dev,single
+iloprost,1,iloprost,iloprost,1,dev,single
+imigluceraza,1,imigluceraza,imigluceraza,1,dev,single
+imikvimod,1,imikvimod,imikvimod,1,dev,single
+"imunoglobulin, normalni humani za intravaskularnu primjenu",2,"imunoglobulin, normalni humani za intravaskularnu primjenu",imunoglobulin | normalni humani za intravaskularnu primjenu,2,dev,combination
+indapamid,1,indapamid,indapamid,1,dev,single
+"indapamid, perindopril",2,"indapamid, perindopril",indapamid | perindopril,2,dev,combination
+"indapamid, telmisartan",2,"indapamid, telmisartan",indapamid | telmisartan,2,dev,combination
+"indapamid, valsartan",2,"indapamid, valsartan",indapamid | valsartan,2,dev,combination
+indometacin,1,indometacin,indometacin,1,dev,single
+inklisiran,1,inklisiran,inklisiran,1,dev,single
+inozin acedoben dimepranol,1,inozin acedoben dimepranol,inozin acedoben dimepranol,1,dev,single
+insulin,1,insulin,insulin,1,dev,single
+insulin aspart,1,insulin aspart,insulin aspart,1,dev,single
+insulin detemir,1,insulin detemir,insulin detemir,1,dev,single
+insulin glargin,1,insulin glargin,insulin glargin,1,dev,single
+"insulin glargin, liksisenatid",2,"insulin glargin, liksisenatid",insulin glargin | liksisenatid,2,dev,combination
+insulin lispro,1,insulin lispro,insulin lispro,1,dev,single
+"interferon beta-1b, rekombinantni",2,"interferon beta-1b, rekombinantni",interferon beta-1b | rekombinantni,2,dev,combination
+ipilimumab,1,ipilimumab,ipilimumab,1,dev,single
+irbesartan,1,irbesartan,irbesartan,1,dev,single
+ivabradin,1,ivabradin,ivabradin,1,dev,single
+jobitridol,1,jobitridol,jobitridol,1,dev,single
+jodiksanol,1,jodiksanol,jodiksanol,1,dev,single
+jomeprol,1,jomeprol,jomeprol,1,dev,single
+jopromid,1,jopromid,jopromid,1,dev,single
+joversol,1,joversol,joversol,1,dev,single
+kabazitaksel,1,kabazitaksel,kabazitaksel,1,dev,single
+kalcifediol,1,kalcifediol,kalcifediol,1,dev,single
+kalcijum-karbonat,1,kalcijum-karbonat,kalcijum-karbonat,1,dev,single
+"kalcijum-karbonat, magnezijum-karbonat",2,"kalcijum-karbonat, magnezijum-karbonat",kalcijum-karbonat | magnezijum-karbonat,2,dev,combination
+kalcitriol,1,kalcitriol,kalcitriol,1,dev,single
+kandesartan,1,kandesartan,kandesartan,1,dev,single
+kapecitabin,1,kapecitabin,kapecitabin,1,dev,single
+"karbidopa, levodopa",2,"karbidopa, levodopa",karbidopa | levodopa,2,dev,combination
+karbocistein,1,karbocistein,karbocistein,1,dev,single
+karboplatin,1,karboplatin,karboplatin,1,dev,single
+karvedilol,1,karvedilol,karvedilol,1,dev,single
+kaspofungin,1,kaspofungin,kaspofungin,1,dev,single
+ketokonazol,1,ketokonazol,ketokonazol,1,dev,single
+ketoprofen,1,ketoprofen,ketoprofen,1,dev,single
+ketotifen,1,ketotifen,ketotifen,1,dev,single
+kiseonik,1,kiseonik,kiseonik,1,dev,single
+kladribin,1,kladribin,kladribin,1,dev,single
+klaritromicin,1,klaritromicin,klaritromicin,1,dev,single
+klindamicin,1,klindamicin,klindamicin,1,dev,single
+klobetazol,1,klobetazol,klobetazol,1,dev,single
+kloksacilin,1,kloksacilin,kloksacilin,1,dev,single
+klozapin,1,klozapin,klozapin,1,dev,single
+kobimetinib,1,kobimetinib,kobimetinib,1,dev,single
+kodein,1,kodein,kodein,1,dev,single
+kofein,1,kofein,kofein,1,dev,single
+kolistin,1,kolistin,kolistin,1,dev,single
+ksilometazolin,1,ksilometazolin,ksilometazolin,1,dev,single
+kvetiapin,1,kvetiapin,kvetiapin,1,dev,single
+lacidipin,1,lacidipin,lacidipin,1,dev,single
+lakozamid,1,lakozamid,lakozamid,1,dev,single
+laktuloza,1,laktuloza,laktuloza,1,dev,single
+lamivudin,1,lamivudin,lamivudin,1,dev,single
+"lamivudin, zidovudin",2,"lamivudin, zidovudin",lamivudin | zidovudin,2,dev,combination
+lamotrigin,1,lamotrigin,lamotrigin,1,dev,single
+lanadelumab,1,lanadelumab,lanadelumab,1,dev,single
+lansoprazol,1,lansoprazol,lansoprazol,1,dev,single
+lantan karbonat,1,lantan karbonat,lantan karbonat,1,dev,single
+laronidaza,1,laronidaza,laronidaza,1,dev,single
+latanoprost,1,latanoprost,latanoprost,1,dev,single
+"latanoprost, timolol",2,"latanoprost, timolol",latanoprost | timolol,2,dev,combination
+leflunomid,1,leflunomid,leflunomid,1,dev,single
+letrozol,1,letrozol,letrozol,1,dev,single
+levetiracetam,1,levetiracetam,levetiracetam,1,dev,single
+levocetirizin,1,levocetirizin,levocetirizin,1,dev,single
+levomepromazin,1,levomepromazin,levomepromazin,1,dev,single
+levometadon,1,levometadon,levometadon,1,dev,single
+levotiroksin-natrijum,1,levotiroksin-natrijum,levotiroksin-natrijum,1,dev,single
+linagliptin,1,linagliptin,linagliptin,1,dev,single
+"linagliptin, metformin",2,"linagliptin, metformin",linagliptin | metformin,2,dev,combination
+linezolid,1,linezolid,linezolid,1,dev,single
+linkomicin,1,linkomicin,linkomicin,1,dev,single
+liofilizirana kultura Saccharomyces boulardii,1,liofilizirana kultura saccharomyces boulardii,liofilizirana kultura saccharomyces boulardii,1,dev,single
+liraglutid,1,liraglutid,liraglutid,1,dev,single
+loperamid,1,loperamid,loperamid,1,dev,single
+lorlatinib,1,lorlatinib,lorlatinib,1,dev,single
+losartan,1,losartan,losartan,1,dev,single
+lutropin alfa,1,lutropin alfa,lutropin alfa,1,dev,single
+macitentan,1,macitentan,macitentan,1,dev,single
+manitol,1,manitol,manitol,1,dev,single
+"manitol, natrijum-laktat",2,"manitol, natrijum-laktat",manitol | natrijum-laktat,2,dev,combination
+mebendazol,1,mebendazol,mebendazol,1,dev,single
+mebeverin,1,mebeverin,mebeverin,1,dev,single
+megestrol,1,megestrol,megestrol,1,dev,single
+meloksikam,1,meloksikam,meloksikam,1,dev,single
+memantin,1,memantin,memantin,1,dev,single
+meropenem,1,meropenem,meropenem,1,dev,single
+mesalazin,1,mesalazin,mesalazin,1,dev,single
+mesna,1,mesna,mesna,1,dev,single
+metadon,1,metadon,metadon,1,dev,single
+metamizol natrijum,1,metamizol natrijum,metamizol natrijum,1,dev,single
+metformin,1,metformin,metformin,1,dev,single
+metildopa,1,metildopa,metildopa,1,dev,single
+metilergometrin,1,metilergometrin,metilergometrin,1,dev,single
+metilprednizolon,1,metilprednizolon,metilprednizolon,1,dev,single
+metoklopramid,1,metoklopramid,metoklopramid,1,dev,single
+metoksi polietilen glikol-epoetin beta,1,metoksi polietilen glikol-epoetin beta,metoksi polietilen glikol-epoetin beta,1,dev,single
+metotreksat,1,metotreksat,metotreksat,1,dev,single
+metronidazol,1,metronidazol,metronidazol,1,dev,single
+"metronidazol, mikonazol",2,"metronidazol, mikonazol",metronidazol | mikonazol,2,dev,combination
+midazolam,1,midazolam,midazolam,1,dev,single
+mikonazol,1,mikonazol,mikonazol,1,dev,single
+mirikizumab,1,mirikizumab,mirikizumab,1,dev,single
+mirtazapin,1,mirtazapin,mirtazapin,1,dev,single
+mliječno kiselinske bakterije,1,mliječno kiselinske bakterije,mliječno kiselinske bakterije,1,dev,single
+mometazon,1,mometazon,mometazon,1,dev,single
+montelukast,1,montelukast,montelukast,1,dev,single
+morfin,1,morfin,morfin,1,dev,single
+moroktokog alfa,1,moroktokog alfa,moroktokog alfa,1,dev,single
+mosunetuzumab,1,mosunetuzumab,mosunetuzumab,1,dev,single
+mupirocin,1,mupirocin,mupirocin,1,dev,single
+nadroparin,1,nadroparin,nadroparin,1,dev,single
+nafazolin,1,nafazolin,nafazolin,1,dev,single
+naftifin,1,naftifin,naftifin,1,dev,single
+naproksen,1,naproksen,naproksen,1,dev,single
+natalizumab,1,natalizumab,natalizumab,1,dev,single
+natrijum oksibat,1,natrijum oksibat,natrijum oksibat,1,dev,single
+natrijum-hlorid,1,natrijum-hlorid,natrijum-hlorid,1,dev,single
+natrijum-jodid (131 I),1,natrijum-jodid (131 i),natrijum-jodid (131 i),1,dev,single
+"neomicin, nistatin, polimiksin B sulfat",3,"neomicin, nistatin, polimiksin b sulfat",neomicin | nistatin | polimiksin b sulfat,3,dev,combination
+neostigmin,1,neostigmin,neostigmin,1,dev,single
+nepafenak,1,nepafenak,nepafenak,1,dev,single
+nifedipin,1,nifedipin,nifedipin,1,dev,single
+"nifuratel, nistatin",2,"nifuratel, nistatin",nifuratel | nistatin,2,dev,combination
+nifuroksazid,1,nifuroksazid,nifuroksazid,1,dev,single
+nikotin,1,nikotin,nikotin,1,dev,single
+nilotinib,1,nilotinib,nilotinib,1,dev,single
+nimesulid,1,nimesulid,nimesulid,1,dev,single
+nimodipin,1,nimodipin,nimodipin,1,dev,single
+nintedanib,1,nintedanib,nintedanib,1,dev,single
+nistatin,1,nistatin,nistatin,1,dev,single
+"nistatin, oksitetraciklin",2,"nistatin, oksitetraciklin",nistatin | oksitetraciklin,2,dev,combination
+nitrofurantoin,1,nitrofurantoin,nitrofurantoin,1,dev,single
+nivolumab,1,nivolumab,nivolumab,1,dev,single
+nonakog alfa,1,nonakog alfa,nonakog alfa,1,dev,single
+nonakog beta pegol,1,nonakog beta pegol,nonakog beta pegol,1,dev,single
+noradrenalin (norepinefrin),1,noradrenalin (norepinefrin),noradrenalin (norepinefrin),1,dev,single
+noretisteron,1,noretisteron,noretisteron,1,dev,single
+nusinersen,1,nusinersen,nusinersen,1,dev,single
+ofatumumab,1,ofatumumab,ofatumumab,1,dev,single
+ofloksacin,1,ofloksacin,ofloksacin,1,dev,single
+oksaliplatin,1,oksaliplatin,oksaliplatin,1,dev,single
+oksazepam,1,oksazepam,oksazepam,1,dev,single
+oksitocin,1,oksitocin,oksitocin,1,dev,single
+okskarbazepin,1,okskarbazepin,okskarbazepin,1,dev,single
+oktreotid,1,oktreotid,oktreotid,1,dev,single
+olanzapin,1,olanzapin,olanzapin,1,dev,single
+olmesartan medoksomil,1,olmesartan medoksomil,olmesartan medoksomil,1,dev,single
+omalizumab,1,omalizumab,omalizumab,1,dev,single
+omeprazol,1,omeprazol,omeprazol,1,dev,single
+ondansetron,1,ondansetron,ondansetron,1,dev,single
+opikapon,1,opikapon,opikapon,1,dev,single
+osimertinib,1,osimertinib,osimertinib,1,dev,single
+paklitaksel,1,paklitaksel,paklitaksel,1,dev,single
+palbociklib,1,palbociklib,palbociklib,1,dev,single
+paliperidon,1,paliperidon,paliperidon,1,dev,single
+palivizumab,1,palivizumab,palivizumab,1,dev,single
+panitumumab,1,panitumumab,panitumumab,1,dev,single
+pankreatin,1,pankreatin,pankreatin,1,dev,single
+pankuronijum,1,pankuronijum,pankuronijum,1,dev,single
+"papilomavirus (humani tipovi 6,11,16,18,31,33,45,52,58)",1,"papilomavirus (humani tipovi 6,11,16,18,31,33,45,52,58)","papilomavirus (humani tipovi 6,11,16,18,31,33,45,52,58)",1,dev,single
+paroksetin,1,paroksetin,paroksetin,1,dev,single
+pazopanib,1,pazopanib,pazopanib,1,dev,single
+pegfilgrastim,1,pegfilgrastim,pegfilgrastim,1,dev,single
+pembrolizumab,1,pembrolizumab,pembrolizumab,1,dev,single
+pemetreksed,1,pemetreksed,pemetreksed,1,dev,single
+pentaeritritil tetranitrat,1,pentaeritritil tetranitrat,pentaeritritil tetranitrat,1,dev,single
+perindopril,1,perindopril,perindopril,1,dev,single
+pertuzumab,1,pertuzumab,pertuzumab,1,dev,single
+pimekrolimus,1,pimekrolimus,pimekrolimus,1,dev,single
+piridoksin,1,piridoksin,piridoksin,1,dev,single
+pitavastatin,1,pitavastatin,pitavastatin,1,dev,single
+polatuzumab vedotin,1,polatuzumab vedotin,polatuzumab vedotin,1,dev,single
+pomalidomid,1,pomalidomid,pomalidomid,1,dev,single
+ponesimod,1,ponesimod,ponesimod,1,dev,single
+posakonazol,1,posakonazol,posakonazol,1,dev,single
+povidon jod,1,povidon jod,povidon jod,1,dev,single
+pramipeksol,1,pramipeksol,pramipeksol,1,dev,single
+prasugrel,1,prasugrel,prasugrel,1,dev,single
+prazosin,1,prazosin,prazosin,1,dev,single
+"prednizolon, tetrakain, tirotricin",3,"prednizolon, tetrakain, tirotricin",prednizolon | tetrakain | tirotricin,3,dev,combination
+prednizon,1,prednizon,prednizon,1,dev,single
+pregabalin,1,pregabalin,pregabalin,1,dev,single
+promazin,1,promazin,promazin,1,dev,single
+propafenon,1,propafenon,propafenon,1,dev,single
+propranolol,1,propranolol,propranolol,1,dev,single
+prukaloprid,1,prukaloprid,prukaloprid,1,dev,single
+rabeprazol,1,rabeprazol,rabeprazol,1,dev,single
+ranibizumab,1,ranibizumab,ranibizumab,1,dev,single
+ranolazin,1,ranolazin,ranolazin,1,dev,single
+rasagilin,1,rasagilin,rasagilin,1,dev,single
+ravulizumab,1,ravulizumab,ravulizumab,1,dev,single
+ribociklib,1,ribociklib,ribociklib,1,dev,single
+riluzol,1,riluzol,riluzol,1,dev,single
+risdiplam,1,risdiplam,risdiplam,1,dev,single
+risperidon,1,risperidon,risperidon,1,dev,single
+rituksimab,1,rituksimab,rituksimab,1,dev,single
+rivaroksaban,1,rivaroksaban,rivaroksaban,1,dev,single
+ropinirol,1,ropinirol,ropinirol,1,dev,single
+safinamid,1,safinamid,safinamid,1,dev,single
+salbutamol,1,salbutamol,salbutamol,1,dev,single
+sekukinumab,1,sekukinumab,sekukinumab,1,dev,single
+selumetinib,1,selumetinib,selumetinib,1,dev,single
+sertralin,1,sertralin,sertralin,1,dev,single
+sevofluran,1,sevofluran,sevofluran,1,dev,single
+sildenafil,1,sildenafil,sildenafil,1,dev,single
+silimarin,1,silimarin,silimarin,1,dev,single
+simetikon,1,simetikon,simetikon,1,dev,single
+simoktokog alfa,1,simoktokog alfa,simoktokog alfa,1,dev,single
+simvastatin,1,simvastatin,simvastatin,1,dev,single
+sinakalcet,1,sinakalcet,sinakalcet,1,dev,single
+siponimod,1,siponimod,siponimod,1,dev,single
+"sofosbuvir, velpatasvir",2,"sofosbuvir, velpatasvir",sofosbuvir | velpatasvir,2,dev,combination
+somatrogon,1,somatrogon,somatrogon,1,dev,single
+sotalol,1,sotalol,sotalol,1,dev,single
+sotatercept,1,sotatercept,sotatercept,1,dev,single
+spironolakton,1,spironolakton,spironolakton,1,dev,single
+sugamadeks,1,sugamadeks,sugamadeks,1,dev,single
+sugemalimab,1,sugemalimab,sugemalimab,1,dev,single
+suhi ekstrakt lista bršljena,1,suhi ekstrakt lista bršljena,suhi ekstrakt lista bršljena,1,dev,single
+suhi ekstrakt medvjetkinog lista,1,suhi ekstrakt medvjetkinog lista,suhi ekstrakt medvjetkinog lista,1,dev,single
+suksametonijum,1,suksametonijum,suksametonijum,1,dev,single
+sulfasalazin,1,sulfasalazin,sulfasalazin,1,dev,single
+sulpirid,1,sulpirid,sulpirid,1,dev,single
+sumatriptan,1,sumatriptan,sumatriptan,1,dev,single
+tafamidis,1,tafamidis,tafamidis,1,dev,single
+takrolimus,1,takrolimus,takrolimus,1,dev,single
+talidomid,1,talidomid,talidomid,1,dev,single
+tamsulosin,1,tamsulosin,tamsulosin,1,dev,single
+tehnecijum (99mTc) pertehnetat,1,tehnecijum (99mtc) pertehnetat,tehnecijum (99mtc) pertehnetat,1,dev,single
+teikoplanin,1,teikoplanin,teikoplanin,1,dev,single
+telmisartan,1,telmisartan,telmisartan,1,dev,single
+temozolomid,1,temozolomid,temozolomid,1,dev,single
+tenekteplaza,1,tenekteplaza,tenekteplaza,1,dev,single
+tenofovir disoproksil,1,tenofovir disoproksil,tenofovir disoproksil,1,dev,single
+teofilin,1,teofilin,teofilin,1,dev,single
+terbinafin,1,terbinafin,terbinafin,1,dev,single
+teriflunomid,1,teriflunomid,teriflunomid,1,dev,single
+teriparatide,1,teriparatide,teriparatide,1,dev,single
+testosteron,1,testosteron,testosteron,1,dev,single
+tetanus imunoglobulin,1,tetanus imunoglobulin,tetanus imunoglobulin,1,dev,single
+tetanus toksoid,1,tetanus toksoid,tetanus toksoid,1,dev,single
+"tetanus toksoid, kombinacije sa difterija toksoidom",2,"tetanus toksoid, kombinacije sa difterija toksoidom",tetanus toksoid | kombinacije sa difterija toksoidom,2,dev,combination
+tetrizolin,1,tetrizolin,tetrizolin,1,dev,single
+"tečni ekstrakt lista žalfije, tečni ekstrakt timijana",2,"tečni ekstrakt lista žalfije, tečni ekstrakt timijana",tečni ekstrakt lista žalfije | tečni ekstrakt timijana,2,dev,combination
+tiamazol,1,tiamazol,tiamazol,1,dev,single
+tiamin,1,tiamin,tiamin,1,dev,single
+tianeptin,1,tianeptin,tianeptin,1,dev,single
+tigeciklin,1,tigeciklin,tigeciklin,1,dev,single
+tikagrelor,1,tikagrelor,tikagrelor,1,dev,single
+timolol,1,timolol,timolol,1,dev,single
+"timolol, travoprost",2,"timolol, travoprost",timolol | travoprost,2,dev,combination
+tiokolhikozid,1,tiokolhikozid,tiokolhikozid,1,dev,single
+tiopental,1,tiopental,tiopental,1,dev,single
+tiotropijum-bromid,1,tiotropijum-bromid,tiotropijum-bromid,1,dev,single
+tirotricin,1,tirotricin,tirotricin,1,dev,single
+tirzepatid,1,tirzepatid,tirzepatid,1,dev,single
+tobramicin,1,tobramicin,tobramicin,1,dev,single
+tocilizumab,1,tocilizumab,tocilizumab,1,dev,single
+tofacitinib,1,tofacitinib,tofacitinib,1,dev,single
+tolterodin,1,tolterodin,tolterodin,1,dev,single
+topiramat,1,topiramat,topiramat,1,dev,single
+torasemid,1,torasemid,torasemid,1,dev,single
+trametinib,1,trametinib,trametinib,1,dev,single
+trandolapril,1,trandolapril,trandolapril,1,dev,single
+trastuzumab emtanzin,1,trastuzumab emtanzin,trastuzumab emtanzin,1,dev,single
+travoprost,1,travoprost,travoprost,1,dev,single
+trazodon,1,trazodon,trazodon,1,dev,single
+"trifluridin, tipiracil",2,"trifluridin, tipiracil",trifluridin | tipiracil,2,dev,combination
+triptorelin,1,triptorelin,triptorelin,1,dev,single
+turoktokog alfa,1,turoktokog alfa,turoktokog alfa,1,dev,single
+ulipristal,1,ulipristal,ulipristal,1,dev,single
+upadacitinib,1,upadacitinib,upadacitinib,1,dev,single
+valproinska kiselina,1,valproinska kiselina,valproinska kiselina,1,dev,single
+valsartan,1,valsartan,valsartan,1,dev,single
+vankomicin,1,vankomicin,vankomicin,1,dev,single
+velagluceraze alfa,1,velagluceraze alfa,velagluceraze alfa,1,dev,single
+venetoklaks,1,venetoklaks,venetoklaks,1,dev,single
+venlafaksin,1,venlafaksin,venlafaksin,1,dev,single
+verapamil,1,verapamil,verapamil,1,dev,single
+vinorelbin,1,vinorelbin,vinorelbin,1,dev,single
+vinpocetin,1,vinpocetin,vinpocetin,1,dev,single
+voda za injekciju,1,voda za injekciju,voda za injekciju,1,dev,single
+vodeni ekstrakt mješavine korijena jagorčevine i herbe timijana,1,vodeni ekstrakt mješavine korijena jagorčevine i herbe timijana,vodeni ekstrakt mješavine korijena jagorčevine i herbe timijana,1,dev,single
+ziprazidon,1,ziprazidon,ziprazidon,1,dev,single
+zoledronska kiselina,1,zoledronska kiselina,zoledronska kiselina,1,dev,single
+zolmitriptan,1,zolmitriptan,zolmitriptan,1,dev,single
+zolpidem,1,zolpidem,zolpidem,1,dev,single
+željezo (III) hidroksid saharoza kompleks,1,željezo (iii) hidroksid saharoza kompleks,željezo (iii) hidroksid saharoza kompleks,1,dev,single

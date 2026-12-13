@@ -1,0 +1,34 @@
+id,product,component,truth_en,split,truth,b1,how,has_counterpart,found,correct,wrong
+1,SALTAPSA,sorafenib,sorafenib,test,sorafenib,sorafenib,rule,True,True,True,False
+2,BISOLEX,bromheksin,bromhexine,test,none,,,False,False,False,False
+3,EDEMID,furosemid,furosemide,test,furosemide,furosemide,rule,True,True,True,False
+4,FASINDOR,sunitinib,sunitinib,test,sunitinib,sunitinib,rule,True,True,True,False
+5,CENOMAR,moksifloksacin,moxifloxacin,test,moxifloxacin,moxifloxacin,rule,True,True,True,False
+6,GLUCOSI INFUNDIBILE 5%,glukoza,glucose,test,none,,,False,False,False,False
+7,DIFLUCAN,flukonazol,fluconazole,dev,fluconazole,fluconazole,rule,True,True,True,False
+8,BIOVEN,humani normalni imunoglobulin,human normal immunoglobulin (intravenous),not in registry index,human immunoglobulin g (intravenous),,,True,False,False,False
+9,AVASTA PLUS,ezetimib,ezetimibe,test,ezetimibe,ezetimibe,similarity,True,True,True,False
+9,AVASTA PLUS,atorvastatin,atorvastatin,test,atorvastatin,atorvastatin,rule,True,True,True,False
+10,CIBINQO,abrocitinib,abrocitinib,test,none,,,False,False,False,False
+11,AZAX,azitromicin,azithromycin,test,azithromycin,,,True,False,False,False
+12,ROSUPRIL,rosuvastatin,rosuvastatin,test,rosuvastatin,rosuvastatin,rule,True,True,True,False
+12,ROSUPRIL,ramipril,ramipril,test,ramipril,ramipril,rule,True,True,True,False
+13,ACIPAN,pantoprazol,pantoprazole,test,pantoprazole,pantoprazole,rule,True,True,True,False
+15,ENBREL,etanercept,etanercept,test,etanercept,etanercept,rule,True,True,True,False
+16,ALDIZEM,diltiazem,diltiazem,dev,diltiazem,diltiazem,rule,True,True,True,False
+17,ARCOXIA,etorikoksib,etoricoxib,test,none,,,False,False,False,False
+18,MERALYS - JADRAN,ksilometazolin,xylometazoline,dev,xylometazoline (nasal),,,True,False,False,False
+19,ELIGARD,leuprorelin,leuprorelin,test,leuprolide,,,True,False,False,False
+20,LENALIDOMID ACCORD,lenalidomid,lenalidomide,test,lenalidomide,lenalidomide,rule,True,True,True,False
+21,SCLEFIC,riluzol,riluzole,dev,riluzole,riluzole,rule,True,True,True,False
+22,BETASERC,betahistin,betahistine,dev,none,,,False,False,False,False
+23,ACTEMRA - F. HOFFMANN,tocilizumab,tocilizumab,dev,tocilizumab,tocilizumab,rule,True,True,True,False
+24,GENTAMICIN GALENIKA,gentamicin,gentamicin,dev,gentamicin,gentamicin,rule,True,True,True,False
+25,AIRFLUSAL FORSPIRO,salmeterol,salmeterol,dev,salmeterol,salmeterol,rule,True,True,True,False
+25,AIRFLUSAL FORSPIRO,flutikazon,fluticasone,dev,fluticasone,fluticasone,similarity,True,True,True,False
+26,NAKOM,levodopa,levodopa,dev,levodopa,levodopa,rule,True,True,True,False
+26,NAKOM,karbidopa,carbidopa,dev,none,,,False,False,False,False
+27,ALVOBAC,kolistimetat,colistimethate sodium,not in registry index,colistimethate,colistimethate,similarity,True,True,True,False
+28,MESTINON,piridostigmin,pyridostigmine,test,pyridostigmine,pyridostigmine,similarity,True,True,True,False
+29,ESOMEPRAZOL FARMAVITA,esomeprazol,esomeprazole,test,esomeprazole,esomeprazole,rule,True,True,True,False
+30,DEPO MEDROL,metilprednizolon,methylprednisolone,dev,methylprednisolone,,,True,False,False,False
